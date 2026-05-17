@@ -1,0 +1,410 @@
+2026-05-17 18:31:19,551 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:31:19,548 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:31:46,626 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:31:46,626 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:33:27,966 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:33:27,968 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:33:48,846 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:33:48,862 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:35:02,326 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-05-17 18:35:02,328 - ERROR - Listening Error
+Traceback (most recent call last):
+  File "C:\Users\aseem\OneDrive\Desktop - Copy\Desktop\AI-Assistant\main.py", line 172, in listen
+    elif cmd.startswith("open file"):
+                      ^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 254, in recognize_legacy
+    request = request_builder.build(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 56, in build
+    flac_data = self.build_data(audio_data)
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\recognizers\google.py", line 88, in build_data
+    flac_data = audio_data.get_flac_data(
+        convert_rate=self.to_convert_rate(audio_data.sample_rate),
+        convert_width=2,  # audio samples must be 16-bit
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\site-packages\speech_recognition\audio.py", line 256, in get_flac_data
+    process = subprocess.Popen(
+        [
+    ...<8 lines>...
+        startupinfo=startup_info,
+    )
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aseem\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 1548, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
